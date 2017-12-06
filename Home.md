@@ -1,1 +1,1 @@
-Welcome to the Husk wiki!
+You're probably looking for [this](https://github.com/barbuz/Husk/wiki)
